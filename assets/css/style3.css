@@ -1,0 +1,65 @@
+.body {
+  font-family: Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 670px;
+  margin: 0 auto;
+  padding: 20px 20px 20px;
+}
+
+.container .header {
+    background-color: #f8f8f8;
+    width: 100%;
+    position: relative;
+}
+
+.container .header::after {
+    content: "";
+    position: absolute;
+    width: 60px;
+    height: 2px;
+    background-color: #538c86;
+    top: 60px;
+    left: 46%;
+    border-radius: 4px;
+}
+
+.header .title {
+    text-align: center;
+    font-size: 26px;
+    padding-top: 8px;
+}
+
+.header .menu {
+    margin-top: 40px;
+}
+
+.header .menu-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 70px 20px;
+    list-style: none;
+}
+
+.menu-list a{
+    color: #444;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.menu-list .active{
+    color: #538c86;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(3, 216px);
+    gap: 10px;
+}
+
